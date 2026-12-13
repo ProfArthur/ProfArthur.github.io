@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.profarthur.meta31k",
+        "sha256_cert_fingerprints": ["75:CF:AF:CD:37:95:7B:F2:6F:50:38:31:3B:5C:54:6E:C0:BE:4B:B6:9C:DF:99:15:B3:73:87:CA:70:19:6F:BE"]
+      }
+    }]
